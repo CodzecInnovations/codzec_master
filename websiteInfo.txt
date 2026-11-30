@@ -1,0 +1,465 @@
+================================================================
+WEBSITE INFORMATION — codzecinnovations.com
+Source: https://codzecinnovations.com/
+Extracted: 30 May 2026
+================================================================
+
+
+1. BRAND NAME
+----------------------------------------------------------------
+codzec Innovations
+
+- Positioned as an "Independent IT and AI studio."
+- Logo is the wordmark "codzec Innovations," styled uppercase,
+  bold (font-weight 700), with slight letter-spacing.
+- Page title: "codzec Innovations | IT & AI Solutions for everyone"
+- Bilingual site (English + French), with an "FR" language toggle.
+
+
+2. TAGLINE
+----------------------------------------------------------------
+"Mission-led IT & AI studio"
+
+(Appears as the hero eyebrow line, set in uppercase accent-colored
+small caps above the main headline.)
+
+
+3. ONE-LINER
+----------------------------------------------------------------
+"codzec Innovations builds scalable, secure systems and AI agents
+that move business forward."
+
+This is the hero H1 and the og:description/twitter description.
+
+Supporting meta description:
+"codzec Innovations is a mission-led IT & AI studio delivering
+scalable systems, cloud, security, and product builds that drive
+growth."
+
+
+4. BRAND VOICE
+----------------------------------------------------------------
+Tone: Confident, calm, outcome-focused, and enterprise-credible
+without being stuffy. Speaks directly to the reader ("you," "your
+team," "tell us what you're building").
+
+Characteristics:
+- Outcome- and value-driven ("built for outcomes," "moved the
+  needle," "compound value," "ship value fast").
+- Reassuring / low-drama ("Ready for a calmer IT roadmap?",
+  "stay resilient," "stay confident post-launch").
+- Practical and senior ("Practical technologists with enterprise
+  rigor," "enterprise discipline," "predictable delivery").
+- Concise, active verbs; short declarative sentences.
+- Trust/transparency framing ("integrity-first," "No spam,"
+  "transparent collaboration").
+
+Recurring vocabulary: scalable, secure, resilient, outcomes,
+delivery, growth, measurable, milestones.
+
+
+5. COLORS
+----------------------------------------------------------------
+Defined as CSS custom properties on :root.
+
+Core palette:
+- Background (--bg):        #0c0f18  (deep near-black navy)
+- Text (--text):           #f7f8fb  (near-white)
+- Muted text (--muted):    #c8c9d5  (soft gray-lavender)
+- Accent (--accent):       #50d5b7  (mint / teal green)
+- Accent 2 (--accent-2):   #ff9f43  (warm orange)
+
+Surface / line tokens (translucent, over the dark bg):
+- Card surface (--card):         rgba(255,255,255,0.03)
+- Strong card (--card-strong):   rgba(255,255,255,0.06)
+- Hairline border (--line):      rgba(255,255,255,0.12)
+- Shadow (--shadow):             0 20px 40px rgba(0,0,0,0.35)
+
+Other notable color usage:
+- Primary button gradient: linear-gradient(120deg, #50d5b7,
+  #74f2d6) with dark text #041013.
+- Ghost button: white text on rgba(255,255,255,0.04).
+- Error/status text: #ff9f9f (errors), accent mint for success.
+- Form inputs: rgba(0,0,0,0.35) fields, accent focus outline.
+
+Theme: Dark mode throughout, mint + orange dual-accent scheme.
+
+Typography (related design token):
+- Headings/body: "Space Grotesk" (Google Fonts, weights 400-700).
+- Serif accent face loaded: "Instrument Serif" (incl. italic).
+- Fallbacks: Helvetica Neue, Arial, sans-serif.
+
+Layout tokens:
+- Corner radius (--radius): 18px (pills use 999px).
+- Max content width (--content): 1100px.
+
+
+6. NAVIGATION MENU
+----------------------------------------------------------------
+Sticky top bar with blurred translucent background
+(rgba(12,15,24,0.8), backdrop-filter blur) and a bottom hairline.
+
+Left: Logo "codzec Innovations"
+Primary nav links (anchor to in-page sections):
+- Services   -> #services
+- Work       -> #work
+- Mission    -> #about
+- Strategy   -> #strategy
+- Contact    -> #contact
+
+Right-side controls:
+- "FR" language toggle button (EN <-> FR).
+- Hamburger menu button (shown on mobile <= 820px; nav collapses
+  into a slide-down panel).
+
+Footer also repeats navigation (see section 14).
+
+
+7. HERO SECTION
+----------------------------------------------------------------
+Two-column grid (text + floating card) inside a gradient panel.
+
+Eyebrow:   "Mission-led IT & AI studio"
+Headline:  "codzec Innovations builds scalable, secure systems and
+            AI agents that move business forward."
+Subtext:   "We deliver cutting-edge, resilient solutions that
+            streamline operations, enhance customer experiences,
+            and drive sustainable growth."
+
+Hero buttons:
+- "Book a discovery call"  (primary)  -> #contact
+- "View portfolio"         (ghost)    -> #work
+
+Hero stats (animated reveal, staggered):
+- 4+        Projects delivered
+- 99.95%    Uptime managed
+- 4         Industries served
+
+Hero side card (the floating "Mission" card):
+- Badge:  "Mission"
+- Title:  "Deliver scalable, secure solutions that compound value."
+- Body:   "We combine architecture, engineering, AI, and security
+           to launch products without compromising reliability."
+- Bullets:
+    * Customer-centric, quality-driven delivery
+    * Transparent, integrity-first collaboration
+    * Agile, adaptive execution with measurable milestones
+- Inline CTA: "Ask about our 6-week accelerator" -> "Schedule"
+  (#contact)
+
+Hero visual styling: linear-gradient panel (135deg mint -> orange
+-> dark), 1px hairline border, soft shadow, and two animated,
+blurred radial "glow blobs" (::before / ::after) that pulse.
+
+
+8. SHADERS / BACKGROUNDS
+----------------------------------------------------------------
+Grain overlay (.grain):
+- Full-viewport fixed overlay (inset:0, pointer-events:none).
+- Procedural film-grain texture generated by an inline SVG filter:
+  feTurbulence, type="fractalNoise", baseFrequency 0.8,
+  numOctaves 3, stitchTiles="stitch", rendered at opacity 0.09.
+- mix-blend-mode: soft-light over the page; z-index 0.
+
+Body background:
+- Layered radial gradients on top of --bg (#0c0f18):
+    * Mint glow  at 15% 20%  -> rgba(80,213,183,0.08)
+    * Orange glow at 80% 10% -> rgba(255,159,67,0.08)
+
+Hero panel background + animated blobs:
+- Base: linear-gradient(135deg, rgba(80,213,183,0.12),
+  rgba(255,159,67,0.10), rgba(12,15,24,0.8)).
+- ::after  = mint radial blob, blur(30px), pulse animation 10s.
+- ::before = orange radial blob, blur(30px), pulse 12s (reverse).
+
+Other gradient/decorative backgrounds:
+- Service cards (.card::after): orange radial glow blob in the
+  corner (rgba(255,159,67,0.16)).
+- Process step numbers (.step__num): mint->orange diagonal
+  gradient (140deg).
+- CTA panel (.cta): mint->orange linear gradient (135deg).
+- Top bar & mobile nav: translucent dark with backdrop blur.
+
+Keyframe animations used by backgrounds:
+- @keyframes pulse  (opacity + scale, used by hero glow blobs).
+- @keyframes float  (gentle vertical bob, used by hero card).
+
+
+9. SCROLL AREAS
+----------------------------------------------------------------
+The site is a single-page, anchor-scroll layout. Section IDs:
+#main, #services, #work, #about, #strategy, #contact.
+
+Scroll-reveal animation system (driven by script.js, an
+IntersectionObserver-style "in-view" toggle):
+- .reveal  : starts at opacity 0, translateY(22px), blur(6px).
+- .in-view : animates to opacity 1, translateY(0), blur(0)
+             over ~0.6s ease.
+- Stagger delays: .delay-1 (0.08s), .delay-2 (0.16s),
+                  .delay-3 (0.24s) — used on hero stats/card.
+- .float    : 8s infinite floating bob (hero mission card).
+
+Sticky behavior:
+- .topbar is position: sticky; top: 0 (stays pinned while
+  scrolling).
+
+Accessibility / motion:
+- @media (prefers-reduced-motion: reduce) disables animations
+  and transitions.
+- On screens <= 540px, reveal animations are disabled (content
+  shown immediately).
+- "Skip to main content" link for keyboard users.
+
+
+10. FEATURES SECTION  ("What we do" / Services — #services)
+----------------------------------------------------------------
+Section header:
+- Eyebrow: "What we do"
+- Title:   "Full-stack services and AI capabilities, built for
+            outcomes."
+- Body:    "Architecture, delivery, and support blended with
+            security and automation so you launch fast and stay
+            resilient."
+
+Service cards (11 total — each has a pill label, title, summary,
+and a 3-item bullet list):
+
+1) Software Development — "Product builds"
+   Design and ship web/mobile apps and backend APIs that scale
+   cleanly.
+   - Web & mobile applications
+   - Backend APIs and microservices
+   - E-commerce & custom CMS
+
+2) Cloud & DevOps — "Reliable delivery"
+   Cloud migration, IaC, and CI/CD to keep shipping fast and safe.
+   - AWS/GCP/Azure
+   - Zero-downtime migrations
+   - CI/CD pipelines and observability
+
+3) IT Consulting — "Guidance & support"
+   Technical audits, stack recommendations, and on-call coverage.
+   - Architecture and security audits
+   - Stack and tool selection
+   - Runbooks and 24/7 support
+
+4) Penetration Testing — "Security-first"
+   Offensive testing and hardening for cloud, apps, and APIs.
+   - Security audits and threat modeling
+   - Compliance readiness (SOC2, ISO)
+   - Remediation playbooks
+
+5) UI/UX Design — "Design that converts"
+   From wireframes to responsive systems with accessibility in
+   mind.
+   - Wireframing and prototyping
+   - Responsive product design
+   - Design systems and handoff
+
+6) Marketing & Growth — "Marketing that moves the needle"
+   Strategy, campaigns, and performance ops to fuel launches and
+   scale.
+   - Go-to-market strategy and messaging
+   - Paid, SEO, and lifecycle campaigns
+   - Analytics, landing pages, CRO
+
+7) Data & Analytics — "Decision intelligence"
+   Dashboards, ML, and predictive analytics wired into your ops.
+   - Dashboard and BI delivery
+   - ML and predictive analytics
+   - Power BI dashboards and reports
+   - Data pipelines and governance
+
+8) Power BI — "Power BI & analytics ops"
+   Enterprise-grade reporting, data models, and governance with
+   Power BI.
+   - End-to-end dashboard and report delivery
+   - Semantic models, DAX optimization, and performance tuning
+   - Row-level security, governance, and workspace management
+
+9) API & Integrations — "Connected systems"
+   REST/GraphQL APIs and integrations across payments, ERP, and
+   data.
+   - REST/GraphQL design
+   - 3rd-party and ERP integrations
+   - Partner platform enablement
+
+10) Staff Augmentation — "Elastic teams"
+    Engineers, designers, and QA embedded with your squad.
+    - Developers, designers, QA
+    - Dedicated pods or fractional leads
+    - On-demand ramp up/down
+
+11) AI Agents — "Automation that learns"
+    AI agents and copilots to accelerate workflows and support.
+    - Process automation with LLMs
+    - Retrieval-augmented agents
+    - Human-in-the-loop guardrails
+
+Related capability/credibility band (Mission & values section):
+- 6 months  — In industry
+- Pods      — PM + Eng + Design for each engagement
+- 24/7      — Support and on-call rotations
+- Certified — AWS, GCP, Azure, Kubernetes, Terraform
+
+
+11. PRICING SECTION
+----------------------------------------------------------------
+NOTE: The website does NOT publish a dedicated pricing section,
+price tiers, or dollar figures. Pricing is handled via direct
+contact (discovery call / contact form).
+
+Closest pricing-adjacent / packaging content:
+
+a) Engagement model ("Structured to ship value fast.")
+   A 3-step delivery process used to scope and price work:
+   01  Discovery & blueprint — "We map objectives, architecture
+       options, and risk upfront so delivery is predictable."
+   02  Build & iterate — "Engineering sprints with weekly demos,
+       performance gates, and security checks."
+   03  Launch & support — "Handover, training, and on-call
+       coverage so your team stays confident post-launch."
+
+b) Productized offer mentioned in the hero card:
+   "Ask about our 6-week accelerator" (with a "Schedule" link) —
+   a fixed-duration package, no price stated.
+
+c) Brand & go-to-market section ("Everything you need to show up
+   credibly on day one.") — two packaged deliverable bundles:
+
+   Branding assets — "Checklist"
+   - Logo and brand palette
+   - Website and case-study portfolio
+   - Slide deck for sales and pitches
+   - Social media presence
+
+   Go-to-market — "Launch plan"
+   - Launch website and SEO-ready content
+   - Freelance platforms and cold outreach
+   - Tech events, partnerships, and blogging
+   - Continuous optimization with analytics
+
+
+12. CALLS TO ACTION
+----------------------------------------------------------------
+Primary CTA (repeated): "Book a discovery call" -> #contact
+Secondary CTA:          "View portfolio"        -> #work
+Hero card inline CTA:   "Ask about our 6-week accelerator" +
+                        "Schedule" link -> #contact
+Mission band CTA:       "Schedule" (paired with the accelerator
+                        mention)
+Contact section CTA:    "Send message" (form submit button)
+Footer CTA:             "Book a discovery call" -> #contact
+
+CTA / contact section copy (#contact):
+- Eyebrow: "Let's talk"
+- Title:   "Ready for a calmer IT roadmap?"
+- Body:    "Tell us what you're building. We'll propose a
+            practical plan within 48 hours."
+- Form fields: Name, Work email, Project summary (textarea).
+  Honeypot anti-spam field present; Netlify form handling.
+- Disclaimer: "By submitting you agree to be contacted about your
+  project. No spam."
+
+CTA button styling: pill-shaped; primary = mint gradient on dark
+text; ghost = outlined translucent.
+
+
+13. CARDS
+----------------------------------------------------------------
+The site uses several card patterns, all with 18px radius, 1px
+hairline borders, translucent surfaces, soft shadows, and hover
+lift/glow effects.
+
+a) Hero mission card (.hero__card) — floating, badge + title +
+   body + bullets + inline CTA (see section 7).
+
+b) Service cards (.card) — 11 cards in #services (see section
+   10). Hover: lifts 6px, brighter surface, corner orange glow.
+
+c) Work / portfolio tiles (.tile) — 4 case-study cards in #work,
+   each with sector pill + tag, title, description, and two
+   "metrics" highlight chips (accent-colored):
+
+   1) Construction · Website rebuild —
+      "Gavinpreet Constructions Ltd"
+      "Responsive portfolio and lead-gen site showcasing
+      commercial builds, services, and safety credentials."
+      Metrics: Project gallery with RFQ handoff ·
+               Performance-tuned, secure hosting
+
+   2) Automotive · Booking site —
+      "Shubh Car Detailing & Customization Ltd"
+      "Services and booking site with clear packages, before/
+      after gallery, and routed inquiries."
+      Metrics: Online booking with service menus ·
+               CRM-ready lead routing
+
+   3) Infrastructure · Field ops —
+      "North America Construction Ltd"
+      "Services site highlighting commercial capabilities,
+      compliance, and project highlights."
+      Metrics: Bid pack downloads and contact routing ·
+               Map-based service regions
+
+   4) Events · Brand & site — "The Browntales"
+      "Event organizer site with packages, past events, and
+      streamlined inquiries."
+      Metrics: Story-led landing pages ·
+               Calendar-friendly lead capture
+
+d) Values card (.about__card) — "Core values":
+   - Customer-centricity and clear communication.
+   - Innovation with integrity and transparency.
+   - Quality-driven development with security by default.
+   - Agile and adaptive delivery with measurable milestones.
+
+e) Stat tiles (.about__grid) — 4 mini cards: 6 months / Pods /
+   24/7 / Certified (see section 10).
+
+f) Process step cards (.step) — 01/02/03 with gradient number
+   badges (see section 11a).
+
+g) Strategy cards (.card) — "Branding assets" and "Go-to-market"
+   (see section 11c).
+
+
+14. FOOTER
+----------------------------------------------------------------
+Brand block:
+- Logo: "codzec Innovations"
+- Description: "Independent IT and AI studio delivering
+  infrastructure, products, and support with enterprise
+  discipline."
+
+Company column:
+- Mission       -> #about
+- Services      -> #services
+- Case studies  -> #work
+
+Contact column:
+- Email: info@codzecinnovations.com (mailto link)
+- Phone: +1-604-561-3864 (tel:+16045613864)
+- "Book a discovery call" -> #contact
+
+Legal row:
+- "© 2026 codzec Innovations"
+- "Privacy • Terms"
+
+Footer styling: muted gray text on the dark background, multi-
+column responsive grid, white section headings.
+
+
+================================================================
+ADDITIONAL NOTES
+----------------------------------------------------------------
+- Single-page application; all primary links are in-page anchors.
+- Fully bilingual (EN/FR) via data-i18n attributes + "FR" toggle.
+- Hosting/forms: Netlify (contact form uses data-netlify with a
+  honeypot anti-bot field).
+- Accessibility: skip link, ARIA labels, focus-visible outlines,
+  prefers-reduced-motion support.
+- Note: meta og:image and twitter:image reference codzec.com
+  (https://codzec.com/og-image.jpg), a likely sister/parent
+  domain.
+================================================================
